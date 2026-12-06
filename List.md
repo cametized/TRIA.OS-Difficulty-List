@@ -9,7 +9,7 @@
 
 4. `7.43` **The Beast I Worship: Legacy** by AirStrikeForces, Fugisuy957, & Crystal_RX7 [twldb] [[https://www.youtube.com/watch?v=tKUJnUnzt-U](https://www.youtube.com/watch?v=tKUJnUnzt-U)]
 
-5. `7.39` **Death Corridor** by angeldusked, PabloRios7 & des1red_usernam3 [tpilb] [[https://www.youtube.com/watch?v=CX30PQC-tVc](https://www.youtube.com/watch?v=CX30PQC-tVc)]
+5. `7.39` **Death Corridor** by angeldusked, Epi_cG, vHhyperAzure, & des1red_usernam3 [tpilb] [[https://www.youtube.com/watch?v=CX30PQC-tVc](https://www.youtube.com/watch?v=CX30PQC-tVc)]
 
 6. `7.385` **Pibble's Haven** by Jestive_H [injwl] [[https://www.youtube.com/watch?v=xAiFJier6Fc](https://www.youtube.com/watch?v=xAiFJier6Fc)]
 

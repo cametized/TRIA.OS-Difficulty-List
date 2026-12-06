@@ -385,7 +385,7 @@
 
 191. `6.015` **Eroding Facility** by Maytidis_good [bslpu] [[https://www.youtube.com/watch?v=RgFvzT83pQI](https://www.youtube.com/watch?v=RgFvzT83pQI)]
 
-192. `6.013` **Portalic Escape | Frozen Legacy** [qfawq] [[https://www.youtube.com/watch?v=eZCeZ1poRUY](https://www.youtube.com/watch?v=eZCeZ1poRUY)]
+192. `6.013` **Portalic Escape | Frozen Legacy** by aqua2power [qfawq] [[https://www.youtube.com/watch?v=eZCeZ1poRUY](https://www.youtube.com/watch?v=eZCeZ1poRUY)]
 
 193. `6.010` **[MATRIX]** by Link_Cable [ytmda] [[https://www.youtube.com/watch?v=KkqilCkjhWY](https://www.youtube.com/watch?v=KkqilCkjhWY)]
 
